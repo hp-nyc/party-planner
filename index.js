@@ -34,7 +34,7 @@ async function getParties() {
 
 async function getParty(id) {
   try {
-    const response = await fetch(API + "/events" + id);
+    const response = await fetch(API + "/events/" + id);
     const result = await response.json();
     selectedParty = result.data;
     render();
